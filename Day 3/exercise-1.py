@@ -1,0 +1,10 @@
+num1 = int(input("Enter 1st Number:- "))
+num2 = int(input("Enter 2nd Number:- "))
+
+print ("Addition = ", num1+num2)
+print ("Subtraction = ", num1-num2)
+print ("Multiply = ", num1*num2)
+print ("Divide = ", num1/num2)
+print ("Module = ", num1%num2)
+print ("Floor division = ", num1//num2)
+print ("Power = ", "Number 1 = ", num1 ** 2, "Number 2 =", num2 **2) 
