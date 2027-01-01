@@ -1,0 +1,5 @@
+Name = Pawar Samarth
+Collage = Sandip University, Nashik
+Course = AI
+Goal = AI EngineerGraduation = 2027
+Career Goal = AI Engineer
